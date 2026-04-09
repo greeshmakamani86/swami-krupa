@@ -40,21 +40,24 @@ export default function HomePage() {
         style={{ backgroundImage: "url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600')" }}
       >
         {/* TODO: Replace with your actual workshop photo */}
-        <div className="absolute inset-0 bg-[rgba(44,24,8,0.55)]" />
+        <div className="absolute inset-0 bg-[rgba(44,24,8,0.55)] md:bg-[rgba(44,24,8,0.55)]" />
+        <div className="absolute inset-0 bg-[rgba(20,10,4,0.70)] md:hidden" />
         <div className="container relative py-28 text-center md:py-32">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} className="mx-auto max-w-3xl">
-            <p className="mb-6 text-sm uppercase tracking-[0.35em] text-amber">Premium Carpentry</p>
-            <h1 className="mb-6 text-4xl font-semibold leading-tight md:text-6xl">Crafted With Wood. Built With Passion.</h1>
-            <p className="mx-auto mb-10 max-w-2xl text-base leading-8 text-[#f6e5d3] md:text-lg">
+            <p className="mb-6 text-sm uppercase tracking-[0.35em] text-amber md:text-amber">Premium Carpentry</p>
+            <h1 className="mb-6 text-[2.2rem] font-semibold leading-tight text-white md:text-4xl md:text-sand" style={{ textShadow: '0 2px 8px rgba(0,0,0,0.6)' }}>
+              Crafted With Wood. Built With Passion.
+            </h1>
+            <p className="mx-auto mb-10 max-w-2xl text-base leading-8 text-white md:text-[#f6e5d3] md:text-lg" style={{ textShadow: '0 2px 8px rgba(0,0,0,0.6)' }}>
               Custom woodwork and carpentry for furniture, doors, interiors, kitchens, and restoration with a warm artisanal touch.
             </p>
-            <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Link href="#gallery" className="btn-primary">View Our Work</Link>
+            <div className="flex flex-col items-center justify-center gap-4 sm:flex-row md:flex-row">
+              <Link href="#gallery" className="btn-primary w-full sm:w-auto md:w-auto">View Our Work</Link>
               <a
                 href="https://wa.me/919632913560?text=Hi%2C%20I%20would%20like%20to%20get%20a%20quote%20from%20Swami%20Krupa%20Wood%20Works"
                 target="_blank"
                 rel="noreferrer"
-                className="btn-secondary"
+                className="btn-secondary w-full sm:w-auto md:w-auto"
               >
                 Get a Quote
               </a>
